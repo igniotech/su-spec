@@ -120,3 +120,9 @@ Ordinary script files (such as `.py`, `.js`, and `.sh`) are scanned for content 
 - Endpoint extraction uses static patterns and a limited hostname suffix list; it cannot reliably identify every domain or dynamically assembled destination.
 - Focused mode intentionally does not inspect the contents of its excluded directories. Extensive mode can be much slower and noisier.
 - `.7z` and `.rar` archives are identified but not opened; standalone compressed streams are not recursively inspected. Coverage and archive limits are recorded in the report.
+
+## Support
+
+If you find this project useful and would like to show your appreciation, you can leave a tip on Ko-fi:
+
+[Buy me a coffee](https://ko-fi.com/igniotech)
